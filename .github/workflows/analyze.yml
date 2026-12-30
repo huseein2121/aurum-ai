@@ -1,14 +1,21 @@
-name: AURUM AI Analysis V2
+name: AURUM AI Analysis V3
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * 1-5'
 
 permissions:
   contents: read
 
+concurrency:
+  group: aurum-analysis
+  cancel-in-progress: false
+
 jobs:
   analyze:
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
       - name: Gold Analysis Engine
