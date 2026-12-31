@@ -12,3 +12,5 @@
 12 simplified rules, CSV or synthetic data. Server workflow remains V3; no live signals, backtest or ML. Seven selectable timeframes are analyzed individually, not synchronized.
 
 V6: 25 simplified technical rules; local backtest for each and original ensemble, next-bar open, 2R target, stop-first ambiguity, spread cost, max 10 entries per UTC day per run. Open positions excluded from closed results. No live connection, no volume, no true Elliott/Wyckoff/Harmonic, no combined timeframes. Existing server workflow unchanged. Synthetic data is not evidence of profitability.
+
+V7: local CSV multi-timeframe comparison, five heuristic rule families, trend confirmation, corrected Donchian lookback. Agreement is not probability. Provider workflow unchanged; no public provider output or live execution. Upload index.html, v6.js, v7.js to repository root. Existing files remain. News filter not implemented.
