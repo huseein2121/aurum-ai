@@ -7,3 +7,6 @@
 
 ## V3
 استبدل ملف .github/workflows/analyze.yml الموجود بمحتوى النسخة الجديدة يدوياً. الجدولة كل 15 دقيقة من الاثنين إلى الجمعة UTC، خمس طلبات في التشغيل، نحو 480 طلباً في اليوم المجدول دون التشغيل اليدوي. قد تتأخر الجدولة أو تتوقف بسبب حدود الخدمة. لا يتم نشر نتائج المزود أو تخزينها. الحد المحلي 10 إشارات لكل يوم UTC في المتصفح فقط، وليس حد خادم. لا يوجد تقييم آلي للصفقات أو تنبيهات أو ذكاء اصطناعي مدرب.
+
+## V5 local lab
+12 simplified rules, CSV or synthetic data. Server workflow remains V3; no live signals, backtest or ML. Seven selectable timeframes are analyzed individually, not synchronized.
